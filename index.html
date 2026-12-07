@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator" role="application" aria-label="Simple Calculator">
+        <div class="display" aria-live="polite">
+            <div class="expression" id="expression"></div>
+            <div class="output" id="output">0</div>
+        </div>
+
+        <div class="keypad">
+            <button type="button" class="btn btn-utility" data-action="clear" aria-label="All Clear">AC</button>
+            <button type="button" class="btn btn-utility" data-action="backspace" aria-label="Backspace">⌫</button>
+            <button type="button" class="btn btn-utility" data-action="percent" aria-label="Percent">%</button>
+            <button type="button" class="btn btn-operator" data-operator="÷" aria-label="Divide">÷</button>
+
+            <button type="button" class="btn" data-digit="7">7</button>
+            <button type="button" class="btn" data-digit="8">8</button>
+            <button type="button" class="btn" data-digit="9">9</button>
+            <button type="button" class="btn btn-operator" data-operator="×" aria-label="Multiply">×</button>
+
+            <button type="button" class="btn" data-digit="4">4</button>
+            <button type="button" class="btn" data-digit="5">5</button>
+            <button type="button" class="btn" data-digit="6">6</button>
+            <button type="button" class="btn btn-operator" data-operator="-" aria-label="Subtract">−</button>
+
+            <button type="button" class="btn" data-digit="1">1</button>
+            <button type="button" class="btn" data-digit="2">2</button>
+            <button type="button" class="btn" data-digit="3">3</button>
+            <button type="button" class="btn btn-operator" data-operator="+" aria-label="Add">+</button>
+
+            <button type="button" class="btn btn-utility" data-action="toggle-sign" aria-label="Toggle Sign">±</button>
+            <button type="button" class="btn" data-digit="0">0</button>
+            <button type="button" class="btn" data-action="decimal" aria-label="Decimal Point">.</button>
+            <button type="button" class="btn btn-equals" data-action="equals" aria-label="Equals">=</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
